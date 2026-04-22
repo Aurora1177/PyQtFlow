@@ -1,0 +1,73 @@
+{
+  "type": "frame",
+  "tag": "loginCard",
+  "x": 40,
+  "y": 40,
+  "w": 420,
+  "h": 360,
+  "text": "",
+  "layout_mode": "none",
+  "style": {
+    "background_color": "#ffffff",
+    "border_color": "#e8e8e8",
+    "border_width": 1,
+    "border_radius": 12,
+    "qss_extra": "#loginCard {\n  background-color: #ffffff;\n  border-radius: 12px;\n}\nQLabel#loginTitle {\n  font-size: 22px;\n  font-weight: bold;\n  color: #262626;\n}\nQPushButton#loginBtn {\n  background-color: #1677ff;\n  color: white;\n  border-radius: 8px;\n  font-size: 15px;\n  font-weight: bold;\n  border: none;\n  padding: 8px;\n}\nQPushButton#loginBtn:hover {\n  background-color: #4096ff;\n}"
+  },
+  "children": [
+    {
+      "type": "label",
+      "tag": "loginTitle",
+      "x": 40,
+      "y": 32,
+      "w": 340,
+      "h": 32,
+      "text": "Turing AI QC",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#262626",
+        "font_size": 22,
+        "font_weight": "bold"
+      },
+      "children": []
+    },
+    {
+      "type": "label",
+      "tag": "loginHint",
+      "x": 40,
+      "y": 88,
+      "w": 340,
+      "h": 20,
+      "text": "Sign in to continue",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#8c8c8c",
+        "font_size": 13
+      },
+      "children": []
+    },
+    {
+      "type": "button",
+      "tag": "loginBtn",
+      "x": 40,
+      "y": 260,
+      "w": 340,
+      "h": 48,
+      "text": "Sign in",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "#1677ff",
+        "border_width": 0,
+        "border_radius": 8,
+        "text_color": "#ffffff",
+        "font_size": 15,
+        "font_weight": "bold"
+      },
+      "children": []
+    }
+  ]
+}

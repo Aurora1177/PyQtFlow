@@ -1,0 +1,56 @@
+{
+  "type": "frame",
+  "tag": "categoryCard",
+  "x": 20,
+  "y": 20,
+  "w": 200,
+  "h": 200,
+  "layout_mode": "none",
+  "style": {
+    "background_color": "#ffffff",
+    "border_color": "transparent",
+    "border_width": 2,
+    "border_radius": 20,
+    "qss_extra": "#categoryCard {\n  background-color: #ffffff;\n  border-radius: 20px;\n  border: 2px solid transparent;\n}"
+  },
+  "children": [
+    {
+      "type": "label",
+      "tag": "cardTitle",
+      "x": 24,
+      "y": 24,
+      "w": 152,
+      "h": 100,
+      "text": "Category",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#262626",
+        "font_size": 16,
+        "font_weight": "500"
+      },
+      "children": []
+    },
+    {
+      "type": "button",
+      "tag": "cardAction",
+      "x": 40,
+      "y": 140,
+      "w": 120,
+      "h": 36,
+      "text": "Open",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "#1677ff",
+        "border_width": 0,
+        "border_radius": 15,
+        "text_color": "#ffffff",
+        "font_size": 14,
+        "font_weight": "bold",
+        "qss_extra": "QPushButton#cardAction:hover { background-color: #4096ff; }"
+      },
+      "children": []
+    }
+  ]
+}

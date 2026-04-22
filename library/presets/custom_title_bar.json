@@ -1,0 +1,89 @@
+{
+  "type": "frame",
+  "tag": "customTitleBar",
+  "x": 0,
+  "y": 0,
+  "w": 800,
+  "h": 40,
+  "tool_tip": "",
+  "text": "",
+  "layout_mode": "none",
+  "style": {
+    "background_color": "#1f3b77",
+    "border_color": "#102044",
+    "border_width": 0,
+    "border_radius": 0,
+    "qss_extra": "#customTitleBar {\n  background: qlineargradient(x1:0, y1:0, x2:1, y2:0,\n    stop:0 #1f3b77, stop:1 #244c9a);\n  border-bottom: 1px solid #102044;\n}\n#customTitleBar QLabel#titleLabel {\n  color: #ffffff;\n  font-size: 13px;\n  font-weight: 500;\n}\n#customTitleBar QPushButton {\n  border: none;\n  background: transparent;\n  color: #e0e0e0;\n  padding: 0 10px;\n}\n#customTitleBar QPushButton:hover {\n  background: rgba(255,255,255,0.12);\n  color: #ffffff;\n}\n#customTitleBar QPushButton#closeButton:hover {\n  background: #ff4d4f;\n  color: #ffffff;\n}"
+  },
+  "children": [
+    {
+      "type": "label",
+      "tag": "titleLabel",
+      "x": 12,
+      "y": 10,
+      "w": 400,
+      "h": 22,
+      "text": "QI Window",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#ffffff",
+        "font_size": 13,
+        "font_weight": "500"
+      },
+      "children": []
+    },
+    {
+      "type": "button",
+      "tag": "minButton",
+      "x": 680,
+      "y": 8,
+      "w": 32,
+      "h": 24,
+      "text": "\u2500",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#e0e0e0",
+        "font_size": 12
+      },
+      "children": []
+    },
+    {
+      "type": "button",
+      "tag": "maxButton",
+      "x": 716,
+      "y": 8,
+      "w": 32,
+      "h": 24,
+      "text": "\u25a2",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#e0e0e0",
+        "font_size": 12
+      },
+      "children": []
+    },
+    {
+      "type": "button",
+      "tag": "closeButton",
+      "x": 752,
+      "y": 8,
+      "w": 32,
+      "h": 24,
+      "text": "\u2715",
+      "layout_mode": "none",
+      "style": {
+        "background_color": "transparent",
+        "border_width": 0,
+        "text_color": "#e0e0e0",
+        "font_size": 12
+      },
+      "children": []
+    }
+  ]
+}

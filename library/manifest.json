@@ -1,0 +1,35 @@
+{
+  "presets": [
+    {
+      "id": "custom_title_bar",
+      "title": "QI Custom Title Bar",
+      "title_zh": "QI 标题栏",
+      "file": "presets/custom_title_bar.json"
+    },
+    {
+      "id": "login_card",
+      "title": "Login Card (Turing style)",
+      "title_zh": "登录卡片",
+      "file": "presets/login_card.json"
+    },
+    {
+      "id": "category_card",
+      "title": "Category Card (rounded + primary button)",
+      "title_zh": "分类卡片",
+      "file": "presets/category_card.json"
+    },
+    {
+      "id": "styled_combo",
+      "title": "Styled QComboBox (app combobox look)",
+      "title_zh": "应用下拉框样式",
+      "file": "presets/styled_combo.json"
+    },
+    {
+      "id": "inspection_upload_report",
+      "title": "Inspection report (order upload success)",
+      "title_zh": "检测订单报告（上传成功）",
+      "file": "presets/inspection_report_full_project.json",
+      "kind": "document"
+    }
+  ]
+}

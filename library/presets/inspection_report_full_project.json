@@ -1,0 +1,879 @@
+{
+  "version": 1,
+  "root": {
+    "id": "2ad6f1bf-77a9-4b26-8bcb-15169ae14ebf",
+    "type": "frame",
+    "tag": "root",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 900.0,
+    "h": 700.0,
+    "tool_tip": "",
+    "text": "",
+    "layout_mode": "vbox",
+    "page_id": "",
+    "display_ref": "",
+    "user_data": {
+      "layout_margins": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "layout_spacing": 0
+    },
+    "style": {
+      "background_color": "#f0f2f5",
+      "border_color": "#d9d9d9",
+      "border_width": 0,
+      "border_radius": 0,
+      "shadow_enabled": false,
+      "text_color": "#262626",
+      "font_size": 13,
+      "font_weight": "normal",
+      "qss_extra": ""
+    },
+    "children": [
+      {
+        "id": "a559b90f-b81a-44dc-b4cd-0ef0e1a6eeb7",
+        "type": "frame",
+        "tag": "reportContainer",
+        "x": 0.0,
+        "y": 0.0,
+        "w": 860.0,
+        "h": 620.0,
+        "tool_tip": "",
+        "text": "",
+        "layout_mode": "vbox",
+        "page_id": "",
+        "display_ref": "",
+        "user_data": {
+          "layout_margins": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "layout_spacing": 0,
+          "shadow_effect": true,
+          "shadow_blur": 40,
+          "shadow_dy": 12,
+          "shadow_alpha": 28,
+          "layout_stretch": 1
+        },
+        "style": {
+          "background_color": "#ffffff",
+          "border_color": "#d9d9d9",
+          "border_width": 0,
+          "border_radius": 20,
+          "shadow_enabled": true,
+          "text_color": "#262626",
+          "font_size": 13,
+          "font_weight": "normal",
+          "qss_extra": "QFrame#reportContainer {\n    background: #ffffff;\n    border-radius: 20px;\n}\nQLabel {\n    font-size: 13px;\n    color: #1d1d1f;\n    background: transparent;\n    border: none;\n    font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n}\nQPushButton {\n    padding: 10px 24px;\n    border-radius: 6px;\n    font-size: 13px;\n    font-weight: 500;\n    min-width: 90px;\n    font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n}\nQPushButton#homeBtn {\n    background: #f5f5f5;\n    color: #333333;\n    border: 1px solid #d9d9d9;\n}\nQPushButton#homeBtn:hover {\n    background: #e8e8e8;\n}\nQPushButton#nextBtn {\n    background: #4482FF;\n    color: white;\n    border: none;\n}\nQPushButton#nextBtn:hover {\n    background: #3371ee;\n}\nQPushButton#recordBtn {\n    background: #ffffff;\n    color: #4482FF;\n    border: 1px solid #4482FF;\n}\nQPushButton#recordBtn:hover {\n    background: #f5f5f5;\n}\nQScrollArea {\n    background: transparent;\n    border: none;\n}\nQScrollBar:vertical {\n    background: transparent;\n    width: 6px;\n    margin: 0;\n}\nQScrollBar::handle:vertical {\n    background: #d9d9d9;\n    border-radius: 3px;\n    min-height: 30px;\n}\nQScrollBar::handle:vertical:hover {\n    background: #bfbfbf;\n}\nQScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {\n    height: 0;\n}"
+        },
+        "children": [
+          {
+            "id": "02fc5a50-c3cb-41a2-94ac-67efb5a6c26d",
+            "type": "frame",
+            "tag": "reportBanner",
+            "x": 0.0,
+            "y": 0.0,
+            "w": 800.0,
+            "h": 56.0,
+            "tool_tip": "",
+            "text": "",
+            "layout_mode": "hbox",
+            "page_id": "",
+            "display_ref": "",
+            "user_data": {
+              "layout_margins": [
+                24,
+                20,
+                24,
+                8
+              ],
+              "layout_spacing": 8,
+              "hbox_stretch_end": true
+            },
+            "style": {
+              "background_color": "transparent",
+              "border_color": "#d9d9d9",
+              "border_width": 0,
+              "border_radius": 0,
+              "shadow_enabled": false,
+              "text_color": "#262626",
+              "font_size": 13,
+              "font_weight": "normal",
+              "qss_extra": ""
+            },
+            "children": [
+              {
+                "id": "ff54b851-e6ea-48a6-8ac5-89196ff562b5",
+                "type": "label",
+                "tag": "bannerTitle",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 220.0,
+                "h": 28.0,
+                "tool_tip": "",
+                "text": "检测订单上传成功",
+                "layout_mode": "none",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {},
+                "style": {
+                  "background_color": "transparent",
+                  "border_color": "#d9d9d9",
+                  "border_width": 0,
+                  "border_radius": 0,
+                  "shadow_enabled": false,
+                  "text_color": "#1a1a1a",
+                  "font_size": 18,
+                  "font_weight": "600",
+                  "qss_extra": ""
+                },
+                "children": []
+              },
+              {
+                "id": "435dbe5f-4f7d-48fa-9579-0ca66e13a7d8",
+                "type": "label",
+                "tag": "bannerMeta",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 480.0,
+                "h": 24.0,
+                "tool_tip": "",
+                "text": "ZJ20260415-E6L1PnC59nAn  ·  嘉里物流渠道  ·  鞋类",
+                "layout_mode": "none",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {},
+                "style": {
+                  "background_color": "transparent",
+                  "border_color": "#d9d9d9",
+                  "border_width": 0,
+                  "border_radius": 0,
+                  "shadow_enabled": false,
+                  "text_color": "rgba(0,0,0,0.48)",
+                  "font_size": 15,
+                  "font_weight": "normal",
+                  "qss_extra": ""
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "e7ed0339-0e49-426d-97ef-a6c685aeabbd",
+            "type": "scroll",
+            "tag": "reportScroll",
+            "x": 0.0,
+            "y": 0.0,
+            "w": 820.0,
+            "h": 400.0,
+            "tool_tip": "",
+            "text": "",
+            "layout_mode": "vbox",
+            "page_id": "",
+            "display_ref": "",
+            "user_data": {
+              "layout_stretch": 1,
+              "layout_margins": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "style": {
+              "background_color": "transparent",
+              "border_color": "#d9d9d9",
+              "border_width": 0,
+              "border_radius": 0,
+              "shadow_enabled": false,
+              "text_color": "#262626",
+              "font_size": 13,
+              "font_weight": "normal",
+              "qss_extra": ""
+            },
+            "children": [
+              {
+                "id": "baead11b-810f-45be-8409-0b3a139417e0",
+                "type": "frame",
+                "tag": "reportBodyInner",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 820.0,
+                "h": 480.0,
+                "tool_tip": "",
+                "text": "",
+                "layout_mode": "vbox",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {
+                  "layout_margins": [
+                    16,
+                    16,
+                    16,
+                    10
+                  ],
+                  "layout_spacing": 16
+                },
+                "style": {
+                  "background_color": "transparent",
+                  "border_color": "#d9d9d9",
+                  "border_width": 0,
+                  "border_radius": 0,
+                  "shadow_enabled": false,
+                  "text_color": "#262626",
+                  "font_size": 13,
+                  "font_weight": "normal",
+                  "qss_extra": ""
+                },
+                "children": [
+                  {
+                    "id": "e2717b8a-666d-4dad-885e-5fdb16b255f2",
+                    "type": "frame",
+                    "tag": "ocrCard",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 780.0,
+                    "h": 320.0,
+                    "tool_tip": "",
+                    "text": "",
+                    "layout_mode": "vbox",
+                    "page_id": "",
+                    "display_ref": "",
+                    "user_data": {
+                      "layout_margins": [
+                        16,
+                        16,
+                        16,
+                        16
+                      ],
+                      "layout_spacing": 12
+                    },
+                    "style": {
+                      "background_color": "#ffffff",
+                      "border_color": "#e8e8e8",
+                      "border_width": 1,
+                      "border_radius": 12,
+                      "shadow_enabled": false,
+                      "text_color": "#262626",
+                      "font_size": 13,
+                      "font_weight": "normal",
+                      "qss_extra": ""
+                    },
+                    "children": [
+                      {
+                        "id": "b7c96d11-80f5-4e62-908b-09fbdde4fcf1",
+                        "type": "label",
+                        "tag": "ocrSectionTitle",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 80.0,
+                        "h": 20.0,
+                        "tool_tip": "",
+                        "text": "OCR",
+                        "layout_mode": "none",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {},
+                        "style": {
+                          "background_color": "transparent",
+                          "border_color": "#d9d9d9",
+                          "border_width": 0,
+                          "border_radius": 0,
+                          "shadow_enabled": false,
+                          "text_color": "#6e6e73",
+                          "font_size": 13,
+                          "font_weight": "600",
+                          "qss_extra": ""
+                        },
+                        "children": []
+                      },
+                      {
+                        "id": "fe628659-620f-497a-8b26-06598baee310",
+                        "type": "label",
+                        "tag": "ocrWarn",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 760.0,
+                        "h": 36.0,
+                        "tool_tip": "",
+                        "text": " 信息不一致",
+                        "layout_mode": "none",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {},
+                        "style": {
+                          "background_color": "#fafafa",
+                          "border_color": "#d9d9d9",
+                          "border_width": 1,
+                          "border_radius": 6,
+                          "shadow_enabled": false,
+                          "text_color": "#b91c1c",
+                          "font_size": 13,
+                          "font_weight": "normal",
+                          "qss_extra": ""
+                        },
+                        "children": []
+                      },
+                      {
+                        "id": "34984e14-5224-4e50-9110-89538e0872e1",
+                        "type": "table",
+                        "tag": "ocrMismatchTable",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 760.0,
+                        "h": 160.0,
+                        "tool_tip": "",
+                        "text": "",
+                        "layout_mode": "none",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {
+                          "table_headers": [
+                            "",
+                            "吊牌",
+                            "鞋内标",
+                            "鞋盒"
+                          ],
+                          "table_rows": [
+                            [
+                              "鞋子_US鞋码",
+                              "—",
+                              "8½",
+                              "4½"
+                            ],
+                            [
+                              "鞋子_产地",
+                              "印度尼西亚",
+                              "MADE IN CHINA",
+                              "MADE IN INDONESIA"
+                            ],
+                            [
+                              "鞋子_条形码数字",
+                              "6942556314418",
+                              "—",
+                              "6937504393536"
+                            ],
+                            [
+                              "鞋子_款号",
+                              "1203A761-102",
+                              "T8D90",
+                              "1183B480-401"
+                            ]
+                          ]
+                        },
+                        "style": {
+                          "background_color": "#ffffff",
+                          "border_color": "#e8e8e8",
+                          "border_width": 1,
+                          "border_radius": 8,
+                          "shadow_enabled": false,
+                          "text_color": "#1d1d1f",
+                          "font_size": 10,
+                          "font_weight": "normal",
+                          "qss_extra": ""
+                        },
+                        "children": []
+                      },
+                      {
+                        "id": "594d7117-3521-4fe5-b523-5515519d1fdd",
+                        "type": "frame",
+                        "tag": "ocrBadgesRow",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 760.0,
+                        "h": 36.0,
+                        "tool_tip": "",
+                        "text": "",
+                        "layout_mode": "hbox",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {
+                          "layout_spacing": 8
+                        },
+                        "style": {
+                          "background_color": "transparent",
+                          "border_color": "#d9d9d9",
+                          "border_width": 0,
+                          "border_radius": 0,
+                          "shadow_enabled": false,
+                          "text_color": "#262626",
+                          "font_size": 13,
+                          "font_weight": "normal",
+                          "qss_extra": ""
+                        },
+                        "children": [
+                          {
+                            "id": "ad70d51e-b9b9-44ad-b98c-2ca034518b43",
+                            "type": "label",
+                            "tag": "badge1",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "合格 鞋盒",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 11,
+                              "shadow_enabled": false,
+                              "text_color": "#065f46",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "15153790-23d4-49e1-a9bc-4a7d86ce78ea",
+                            "type": "label",
+                            "tag": "badge2",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "合格 吊牌",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 11,
+                              "shadow_enabled": false,
+                              "text_color": "#065f46",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "0de2d1d0-9d76-431d-81db-3faf58d05506",
+                            "type": "label",
+                            "tag": "badge3",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "合格 鞋内标",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 11,
+                              "shadow_enabled": false,
+                              "text_color": "#065f46",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "f60f7673-4cda-4046-9a39-6301af1eaf44",
+                    "type": "frame",
+                    "tag": "flawCard",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 780.0,
+                    "h": 140.0,
+                    "tool_tip": "",
+                    "text": "",
+                    "layout_mode": "vbox",
+                    "page_id": "",
+                    "display_ref": "",
+                    "user_data": {
+                      "layout_margins": [
+                        16,
+                        16,
+                        16,
+                        16
+                      ],
+                      "layout_spacing": 12
+                    },
+                    "style": {
+                      "background_color": "#ffffff",
+                      "border_color": "#e8e8e8",
+                      "border_width": 1,
+                      "border_radius": 12,
+                      "shadow_enabled": false,
+                      "text_color": "#262626",
+                      "font_size": 13,
+                      "font_weight": "normal",
+                      "qss_extra": ""
+                    },
+                    "children": [
+                      {
+                        "id": "eb3eae50-5dce-4ef2-8f96-a6ad18b0c9d5",
+                        "type": "label",
+                        "tag": "flawTitle",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 200.0,
+                        "h": 22.0,
+                        "tool_tip": "",
+                        "text": "瑕疵检测",
+                        "layout_mode": "none",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {},
+                        "style": {
+                          "background_color": "transparent",
+                          "border_color": "#d9d9d9",
+                          "border_width": 0,
+                          "border_radius": 0,
+                          "shadow_enabled": false,
+                          "text_color": "#1d1d1f",
+                          "font_size": 15,
+                          "font_weight": "600",
+                          "qss_extra": ""
+                        },
+                        "children": []
+                      },
+                      {
+                        "id": "e90dee52-6a59-4568-8bca-66be4e3c3d54",
+                        "type": "frame",
+                        "tag": "flawPillsRow",
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 760.0,
+                        "h": 80.0,
+                        "tool_tip": "",
+                        "text": "",
+                        "layout_mode": "hbox",
+                        "page_id": "",
+                        "display_ref": "",
+                        "user_data": {
+                          "layout_spacing": 8
+                        },
+                        "style": {
+                          "background_color": "transparent",
+                          "border_color": "#d9d9d9",
+                          "border_width": 0,
+                          "border_radius": 0,
+                          "shadow_enabled": false,
+                          "text_color": "#262626",
+                          "font_size": 13,
+                          "font_weight": "normal",
+                          "qss_extra": ""
+                        },
+                        "children": [
+                          {
+                            "id": "54808ce4-ecc6-4b41-8357-7c7a1a749f01",
+                            "type": "label",
+                            "tag": "fp1",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋面",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "60011e25-a661-4b58-a08e-5e7e9f81e6db",
+                            "type": "label",
+                            "tag": "fp2",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋头",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "1a26be9c-5f35-4688-a0be-b32b33faa142",
+                            "type": "label",
+                            "tag": "fp3",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 160.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋身内侧面",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "e19c6924-d65b-422b-a30d-56404442dbf1",
+                            "type": "label",
+                            "tag": "fp4",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 160.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋身外侧面",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "e7e19dd9-6e45-4188-8bd5-6b482b9f03d0",
+                            "type": "label",
+                            "tag": "fp5",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 120.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋后跟",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          },
+                          {
+                            "id": "78f952ef-f176-4fe9-84f2-c0270096ee8e",
+                            "type": "label",
+                            "tag": "fp6",
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 100.0,
+                            "h": 28.0,
+                            "tool_tip": "",
+                            "text": "未检测 鞋底",
+                            "layout_mode": "none",
+                            "page_id": "",
+                            "display_ref": "",
+                            "user_data": {},
+                            "style": {
+                              "background_color": "#fafafc",
+                              "border_color": "rgba(0,0,0,0.08)",
+                              "border_width": 1,
+                              "border_radius": 14,
+                              "shadow_enabled": false,
+                              "text_color": "#3a3a3c",
+                              "font_size": 12,
+                              "font_weight": "normal",
+                              "qss_extra": ""
+                            },
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "0aabf58f-4e96-4490-9bf3-2a08da0367c9",
+            "type": "frame",
+            "tag": "reportFooter",
+            "x": 0.0,
+            "y": 0.0,
+            "w": 820.0,
+            "h": 64.0,
+            "tool_tip": "",
+            "text": "",
+            "layout_mode": "hbox",
+            "page_id": "",
+            "display_ref": "",
+            "user_data": {
+              "layout_margins": [
+                24,
+                12,
+                24,
+                24
+              ],
+              "layout_spacing": 10,
+              "hbox_stretch_start": true
+            },
+            "style": {
+              "background_color": "transparent",
+              "border_color": "#d9d9d9",
+              "border_width": 0,
+              "border_radius": 0,
+              "shadow_enabled": false,
+              "text_color": "#262626",
+              "font_size": 13,
+              "font_weight": "normal",
+              "qss_extra": ""
+            },
+            "children": [
+              {
+                "id": "f3244e55-dcbe-4203-b77b-f6a9c1f30c74",
+                "type": "button",
+                "tag": "recordBtn",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 130.0,
+                "h": 40.0,
+                "tool_tip": "",
+                "text": "查看质检记录",
+                "layout_mode": "none",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {},
+                "style": {
+                  "background_color": "#ffffff",
+                  "border_color": "#4482FF",
+                  "border_width": 1,
+                  "border_radius": 6,
+                  "shadow_enabled": false,
+                  "text_color": "#4482FF",
+                  "font_size": 13,
+                  "font_weight": "500",
+                  "qss_extra": ""
+                },
+                "children": []
+              },
+              {
+                "id": "bbb7258a-0318-4ba9-9208-e958af70e503",
+                "type": "button",
+                "tag": "homeBtn",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 100.0,
+                "h": 40.0,
+                "tool_tip": "",
+                "text": "返回主页",
+                "layout_mode": "none",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {},
+                "style": {
+                  "background_color": "#f5f5f5",
+                  "border_color": "#d9d9d9",
+                  "border_width": 1,
+                  "border_radius": 6,
+                  "shadow_enabled": false,
+                  "text_color": "#333333",
+                  "font_size": 13,
+                  "font_weight": "500",
+                  "qss_extra": ""
+                },
+                "children": []
+              },
+              {
+                "id": "0411d170-c4a4-4e6c-9af1-5e81532fd0cf",
+                "type": "button",
+                "tag": "nextBtn",
+                "x": 0.0,
+                "y": 0.0,
+                "w": 120.0,
+                "h": 40.0,
+                "tool_tip": "",
+                "text": "下一单检测",
+                "layout_mode": "none",
+                "page_id": "",
+                "display_ref": "",
+                "user_data": {},
+                "style": {
+                  "background_color": "#4482FF",
+                  "border_color": "#d9d9d9",
+                  "border_width": 0,
+                  "border_radius": 6,
+                  "shadow_enabled": false,
+                  "text_color": "#ffffff",
+                  "font_size": 13,
+                  "font_weight": "500",
+                  "qss_extra": ""
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {},
+  "graph": {}
+}
